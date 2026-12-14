@@ -1,0 +1,11 @@
+{
+  "ports": "laravel/tinker",
+  "parity": "partial",
+  "missing": [
+    "Saving through models (create, save, update with model hooks and casts) in the scripting shell",
+    "Relations, orWhere and nested conditions, joins and pagination in the scripting shell",
+    "PsySH doc, show and wtf commands",
+    "tinker.php config aliases and casters",
+    "config() helper for keys other than app.name, app.env, app.debug and app.url"
+  ]
+}
